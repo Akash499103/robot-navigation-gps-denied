@@ -1,0 +1,9 @@
+[console_scripts]
+aruco_localizer = tag_localizer.aruco_localizer:main
+astar_planner = tag_localizer.astar_planner:main
+dwa_controller = tag_localizer.dwa_controller:main
+frontier_explorer = tag_localizer.frontier_explorer:main
+navigation_manager = tag_localizer.navigation_manager:main
+tag_localizer = tag_localizer.tag_localizer:main
+zone_caller = tag_localizer.zone_caller:main
+

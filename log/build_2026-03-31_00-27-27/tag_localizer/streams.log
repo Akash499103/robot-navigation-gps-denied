@@ -1,0 +1,26 @@
+[0.317s] Invoking command in '/home/cdac/robot/src/tag_localizer': PYTHONPATH=/home/cdac/robot/build/tag_localizer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cdac/robot/install/tag_localizer/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tag_localizer build --build-base /home/cdac/robot/build/tag_localizer/build install --record /home/cdac/robot/build/tag_localizer/install.log --single-version-externally-managed install_data
+[0.426s] running egg_info
+[0.426s] writing ../../build/tag_localizer/tag_localizer.egg-info/PKG-INFO
+[0.434s] writing dependency_links to ../../build/tag_localizer/tag_localizer.egg-info/dependency_links.txt
+[0.434s] writing entry points to ../../build/tag_localizer/tag_localizer.egg-info/entry_points.txt
+[0.434s] writing requirements to ../../build/tag_localizer/tag_localizer.egg-info/requires.txt
+[0.434s] writing top-level names to ../../build/tag_localizer/tag_localizer.egg-info/top_level.txt
+[0.435s] reading manifest file '../../build/tag_localizer/tag_localizer.egg-info/SOURCES.txt'
+[0.435s] writing manifest file '../../build/tag_localizer/tag_localizer.egg-info/SOURCES.txt'
+[0.435s] running build
+[0.435s] running build_py
+[0.436s] copying tag_localizer/frontier_explorer.py -> /home/cdac/robot/build/tag_localizer/build/lib/tag_localizer
+[0.436s] running install
+[0.436s] running install_lib
+[0.436s] copying /home/cdac/robot/build/tag_localizer/build/lib/tag_localizer/frontier_explorer.py -> /home/cdac/robot/install/tag_localizer/lib/python3.10/site-packages/tag_localizer
+[0.437s] byte-compiling /home/cdac/robot/install/tag_localizer/lib/python3.10/site-packages/tag_localizer/frontier_explorer.py to frontier_explorer.cpython-310.pyc
+[0.438s] running install_data
+[0.438s] running install_egg_info
+[0.439s] removing '/home/cdac/robot/install/tag_localizer/lib/python3.10/site-packages/tag_localizer-0.0.1-py3.10.egg-info' (and everything under it)
+[0.439s] Copying ../../build/tag_localizer/tag_localizer.egg-info to /home/cdac/robot/install/tag_localizer/lib/python3.10/site-packages/tag_localizer-0.0.1-py3.10.egg-info
+[0.439s] running install_scripts
+[0.449s] Installing aruco_localizer script to /home/cdac/robot/install/tag_localizer/lib/tag_localizer
+[0.449s] Installing frontier_explorer script to /home/cdac/robot/install/tag_localizer/lib/tag_localizer
+[0.449s] Installing tag_localizer script to /home/cdac/robot/install/tag_localizer/lib/tag_localizer
+[0.449s] writing list of installed files to '/home/cdac/robot/build/tag_localizer/install.log'
+[0.458s] Invoked command in '/home/cdac/robot/src/tag_localizer' returned '0': PYTHONPATH=/home/cdac/robot/build/tag_localizer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cdac/robot/install/tag_localizer/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/tag_localizer build --build-base /home/cdac/robot/build/tag_localizer/build install --record /home/cdac/robot/build/tag_localizer/install.log --single-version-externally-managed install_data

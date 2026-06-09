@@ -1,0 +1,13 @@
+image_is_rectified: true
+marker_size: 0.3
+reference_frame: map
+camera_frame: camera_link
+marker_frame: aruco_marker_frame
+
+
+markers:
+  0: "stair_entrance"
+  1: "left_room_door"
+  2: "corridor_junction"
+  3: "right_room"
+  4: "bottom_corridor"

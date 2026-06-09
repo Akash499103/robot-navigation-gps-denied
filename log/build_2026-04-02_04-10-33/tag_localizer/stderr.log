@@ -1,0 +1,5 @@
+  File "/home/cdac/robot/install/tag_localizer/lib/python3.10/site-packages/tag_localizer/zone_caller.py", line 19
+    "1": ("main_entrance": (-9.0,  9.0)),
+                         ^
+SyntaxError: invalid syntax
+
