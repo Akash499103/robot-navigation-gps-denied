@@ -72,14 +72,15 @@ and is also being deployed on a physical robot using Raspberry Pi 5.
 ---
 
 ## Project Structure
-src/
-├── tag_localizer/          # Main navigation package
-│   ├── arduino_bridge.py   # Motor control + odometry
-│   ├── astar_planner.py    # A* path planning
-│   ├── dwa_controller.py   # Path following + obstacle avoidance
-│   ├── aruco_localizer.py  # Visual localization
-│   ├── camera_publisher.py # Webcam publisher
-│   └── zone_caller.py      # User interface
-├── ros2_aruco/             # ArUco marker detection
-├── ros2_aruco_interfaces/  # ArUco message types
-└── ydlidar_ros2_driver/    # LiDAR driver (patched for Jazzy)
+
+    src/
+    ├── tag_localizer/             # Main navigation package
+    │   ├── arduino_bridge.py      # Motor control + odometry
+    │   ├── astar_planner.py       # A* path planning
+    │   ├── dwa_controller.py      # Path following + obstacle avoidance
+    │   ├── aruco_localizer.py     # Visual localization
+    │   ├── camera_publisher.py    # Webcam publisher
+    │   └── zone_caller.py         # User interface
+    ├── ros2_aruco/                # ArUco marker detection
+    ├── ros2_aruco_interfaces/     # ArUco message types
+    └── ydlidar_ros2_driver/       # LiDAR driver (patched for Jazzy)
